@@ -1,5 +1,3 @@
-## Como fazer um deploy
-
 No repositório, existem duas branches principais:
 - `main`: Equivalente a um staging. Contém as alterações centralizadas dos PRs, mas não está no ar.
 - `gh-pages`: Produção. Contém os dados que estão realmente presentes em https://aadv-puc.github.io/.
