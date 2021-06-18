@@ -4,6 +4,6 @@ Aqui você encontra informações de como fazer as alterações desejadas no pro
 
 ### Tópicos
 - [Como fazer o setup de desenvolvimento](../blob/main/README.md)
-- Como adicionar um post
+- [Como adicionar um post](Como-adicionar-um-post)
 - Como adicionar áudio um post
 - [Como fazer um deploy](Como-fazer-um-deploy)
