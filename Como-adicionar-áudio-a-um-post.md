@@ -1,7 +1,7 @@
 ## Adicionando o arquivo
 Adicione um arquivo, preferencialmente `.mp3`, `.wav` ou `.ogg` em algum lugar dentro da pasta `assets` do projeto.
 
-Por exemplo, para adicionar o arquivo `aula.mp3`, pode-se colocar ele no seguinte diretório:
+Por exemplo, para adicionar o arquivo `2021-06-17-aula.mp3`, pode-se colocar ele no seguinte diretório:
 `assets/audio/atividades/braille/2021-06-17-aula.mp3`
 
 A estrutura desta pasta é livre, mas para organização sugerimos colocar o áudio dentro da pasta `audio` e dentro de alguma subpasta, separando-os por categoria. Para formatar o nome do arquivo, recomendamos que seja mesmo nome do arquivo do post, mas com a extensão de áudio.
